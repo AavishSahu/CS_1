@@ -1,0 +1,403 @@
+@import url('https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* Main page background */
+body {
+    background-image: url("../img/regular_bg.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 10px;
+}
+
+/* HEADER */
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background-color: rgb(0, 0, 15);
+    margin : 10px;
+    position: fixed;
+    width: 100%;
+    top: 139px;
+    left: 0;
+    right: 0;
+    box-sizing: border-box;
+    z-index: 1000;
+    margin-left: 0;
+}
+
+.navbar button {
+    background-color: rgb(1, 1, 43);
+    border: 1px solid gold;
+    padding: 10px 16px;
+    border-radius: 6px;
+    width: 150px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Navigation hover effect */
+.navbar button:hover {
+    background-color: #f5c451;
+}
+
+.navbar button:hover a {
+    color: #101323;
+}
+
+#register {
+    margin-left: auto;
+}
+
+/* Website logo */
+#logo {
+    background-color: rgb(0, 0, 15);
+    padding: 20px 5px;
+    text-align: left;
+    font-family: "Redaction 50", serif;
+    font-size: 20px;
+    text-decoration: none;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    box-sizing: border-box;    
+    z-index: 1000;
+}
+
+#logo a {
+    color: white;
+    text-decoration: none;
+}
+
+#logo .logo-icon img {
+    width: 50px;
+    height: 50px;
+    vertical-align: left;
+}
+
+#logo .logo-text-1 {
+    font-family: "Redaction 50", serif;
+    color: white;
+    text-decoration: none;
+}
+
+#logo .logo-text-2 {
+    font-family: "Redaction 50", serif;
+    color: red;
+    text-decoration: none;
+}
+
+/* MAIN CONTENT */
+
+.main {
+    margin-top: 210px; 
+}
+
+/* HOMEPAGE */
+
+/* Homepage content layout */
+#index_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Introduction text */
+#box-1 {
+    flex-grow: 2;
+    color: white;
+    background-color: rgba(0, 0, 0);
+    font-family: "Redaction 50", serif;
+    border: 1px solid red;
+    border-radius: 10px;
+    line-height: 2;
+    word-spacing: 5px;
+    letter-spacing: 2px;
+}
+
+#box-1 h2 {
+    text-align: center;
+    font-family: "Redaction 50", serif;
+    color: red;
+    text-shadow: 0 0 12px red;
+}
+
+#box-1 p {
+    margin: 5px;
+    padding: 5px;
+}
+
+/* Highlighted text */
+#box-1 .special_text {
+    color: red
+}
+
+/* Host image */
+#box-2 img {
+    height: 500px;
+    width: 400px;
+}
+
+/* Homepage play section */
+#button_container {
+    background-color: rgba(0, 0, 0, 0.95);
+    border: 2px solid red;
+    border-radius: 5px;
+}
+
+#button_container h4 {
+    color: white;
+    font-family: "Redaction 50", serif;
+    text-align: center;
+}
+
+/* Play button */
+#play_button {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 20px 150px;
+    background-color: #101323;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    border: 2px solid red;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+#play_button:hover {
+    background-color: gold;
+    color: black;
+    box-shadow: 0 0 15px red;
+}
+
+/* LOGIN PAGE */
+
+.login-main {
+    background-image: url("../img/regular_bg.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Redaction 50", serif;
+    color: white;
+}
+
+/* Login form layout */
+.login {
+    width: 500px;
+    padding: 40px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.95);
+    border-radius: 20px;
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.login h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: white;
+    text-shadow: 0 0 12px red;
+}
+
+/* Login input fields */
+.login input {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(0, 0, 15);
+    margin-bottom: 10px 0;
+    border: 1 px solid red;
+    border-radius: 5px;
+    font-size: 16px;
+    color: white;
+}
+
+.login input::placeholder {
+    color: rgb(179, 177, 177)
+}
+
+/* Login button */
+.login button {
+    width: 100%;
+    padding: 10px;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+}
+
+/* REGISTRATION PAGE */
+
+.registration-main {
+    background-image: url("../img/regular_bg.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Redaction 50", serif;
+    color: white;
+}
+
+/* Registration form layout */
+.registration {
+    width: 500px;
+    padding: 40px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.95);
+    border-radius: 20px;
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.registration h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: white;
+    text-shadow: 0 0 12px red;
+}
+
+/* Registration input fields */
+.registration input {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(0, 0, 15);
+    margin-bottom: 10px 0;
+    border: 1 px solid red;
+    border-radius: 5px;
+    font-size: 16px;
+    color: white;
+}
+
+.registration input::placeholder {
+    color: rgb(179, 177, 177);
+}
+
+/* Registration button */
+.registration button {
+    width: 100%;
+    padding: 10px;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+}
+
+/* FEEDBACK MESSAGES */
+
+#feedback {
+    color: red;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+#result {
+    color: green;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* LEADERBOARD PAGE */
+
+/* Leaderboard container */
+.leaderboard-container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 20px;
+    background: black;
+    color: white;
+    text-align: center;
+    border: 1px solid red;
+}
+
+/* Leaderboard table */
+.leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.leaderboard-table th,.leaderboard-table td {
+    padding: 12px;
+    border-bottom: 1px solid #444;
+}
+
+.leaderboard-table th {
+    background: darkred;
+}
+
+.leaderboard-warning {
+    color: red;
+}
+
+/* Play again link */
+.leaderboard-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: darkred;
+    color: white;
+    text-decoration: none;
+}
+
+/* GAME PAGE */
+
+/* Game container */
+.game {
+    width: 60%;
+    margin: 50px auto;
+    padding: 20px;
+    background: black;
+    color: white;
+    text-align: center;
+    border: 1px solid red;
+}
+
+/* Question heading */
+#question {
+    color: red;
+}
+
+/* Game buttons */
+#answers button,.game button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    background: darkred;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#answers button:hover,.game button:hover {
+    background: red;
+}

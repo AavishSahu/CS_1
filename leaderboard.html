@@ -1,0 +1,62 @@
+<!DOCTYPE html> 
+
+<html lang ="en">
+    <head>
+        <title>LEADERBOARD</title>
+        <!-- Link to external CSS and JavaScript -->
+        <link rel="stylesheet" href="css/styles.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="JavaScript/javascript.js" defer></script>
+    </head>
+    <body>
+
+        <!-- Website logo -->
+        <div id ="logo">
+            <h1><a href="index.html">
+                <span class="logo-icon"><img src="img/images.webp" alt="Logo"></span>
+                <span class="logo-text-1">DEATH</span>
+                <span class="logo-text-2">QUIZ</span></a>
+            </h1>
+        </div>
+
+        <!-- Navigation links -->
+        <nav class ="navbar">
+                <button><a class="nav-link" href="index.html">Home</a></button>
+                <button><a class="nav-link" href="game.html">Game</a></button>
+                <button><a class="nav-link" href="leaderboard.html">Leaderboard</a></button>
+                <button><a class="nav-link" href="login.html">Login</a></button>
+                <button id="register"><a class="nav-link" href="registration.html">Register</a></button>
+        </nav>
+
+        <!-- Main leaderboard area -->
+        <main class="main">
+
+            <div class="leaderboard-container">
+
+                <h2>HALL OF THE DAMNED</h2>
+                <p class="leaderboard-subtitle">Only the worthy survive.</p>
+
+                <!-- Displays player rankings and scores -->
+                <table class="leaderboard-table">
+                    <thead>
+                        <tr>
+                            <th>RANK</th>
+                            <th>PLAYER</th>
+                            <th>SCORE</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboard-body"></tbody>
+                </table>
+
+                <p class="leaderboard-warning">Your name could be next... if you survive.</p>
+
+                <!-- Link back to the game -->
+                <a href="game.html" class="leaderboard-button">PLAY AGAIN</a>
+
+            </div>
+
+        </main>
+
+    </body>
+</html>

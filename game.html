@@ -1,0 +1,51 @@
+<!DOCTYPE html> 
+
+<html lang ="en">
+    <head>
+        <title>GAME</title>
+        <!-- Link to external CSS and JavaScript -->
+        <link rel="stylesheet" href="css/styles.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="JavaScript/javascript.js" defer></script>
+    </head>
+    <body>
+
+        <!-- Website logo -->
+        <div id ="logo">
+            <h1><a href="index.html">
+                <span class="logo-icon"><img src="img/images.webp" alt="Logo"></span>
+                <span class="logo-text-1">DEATH</span>
+                <span class="logo-text-2">QUIZ</span></a>
+            </h1>
+        </div>
+
+        <!-- Navigation links -->
+        <nav class ="navbar">
+                <button><a class="nav-link" href="index.html">Home</a></button>
+                <button><a class="nav-link" href="game.html">Game</a></button>
+                <button><a class="nav-link" href="leaderboard.html">Leaderboard</a></button>
+                <button><a class="nav-link" href="login.html">Login</a></button>
+                <button id="register"><a class="nav-link" href="registration.html">Register</a></button>
+        </nav>
+
+        <!-- Main game area -->
+        <main class="main">
+            <div class="game">
+                <!-- Question and answer options are added by JavaScript -->
+                <h2 id="question"></h2>
+                <div id="answers"></div>
+
+                <!-- Displays the player's score -->
+                <p>Score: <span id="score">0</span></p>
+
+                <!-- Moves to the next question -->
+                <button onclick="nextQuestion()">Next Question</button>
+
+                <!-- Displays game feedback -->
+                <p id="feedback"></p>
+            </div>
+
+        </main>
+    </body>
+</html>

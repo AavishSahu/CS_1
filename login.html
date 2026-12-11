@@ -1,0 +1,68 @@
+<!DOCTYPE html> 
+
+<html lang ="en">
+
+    <head>
+        <title>LOGIN</title>
+        <!-- Link to external CSS and JavaScript -->
+        <link rel="stylesheet" href="css/styles.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="JavaScript/javascript.js" defer></script>
+    </head>
+
+    <body>
+
+        <!-- Website logo -->
+        <div id ="logo">
+            <h1><a href="index.html">
+                <span class="logo-icon"><img src="img/images.webp" alt="Logo"></span>
+                <span class="logo-text-1">DEATH</span>
+                <span class="logo-text-2">QUIZ</span></a>
+            </h1>
+        </div>
+
+        <!-- Navigation links -->
+        <nav class ="navbar">
+                <button><a class="nav-link" href="index.html">Home</a></button>
+                <button><a class="nav-link" href="game.html">Game</a></button>
+                <button><a class="nav-link" href="leaderboard.html">Leaderboard</a></button>
+                <button><a class="nav-link" href="login.html">Login</a></button>
+                <button id="register"><a class="nav-link" href="registration.html">Register</a></button>
+        </nav>
+
+        <!-- Main login area -->
+        <main class="main">
+            <div class ="login-main">
+
+                <h2>Welcome to the login page</h2>
+
+                <div class="login">
+
+                    <!-- Login input fields -->
+                    <input type="text" id="username" name="username" placeholder="Username">
+                    <input type="email" id="email" name="email" placeholder="Email adress">
+                    <input type="password" id="password" name="password" placeholder="Password">
+                    <button onclick="loginUser()" id="login-button">Login</button>
+
+                    <!-- Displays login feedback -->
+                    <div>
+                        <p id="feedback"></p>
+                    </div>
+
+                    <!-- Link to registration page -->
+                    <div>
+                        <p>Don't have an account?
+                            <a href="registration.html">Register here</a>
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </body>
+
+</html>
